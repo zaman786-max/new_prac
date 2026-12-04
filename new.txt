@@ -31,3 +31,7 @@ else:
     print("Invalid choice!")
 git pull master 
 git init
+git updated 
+git init master 
+git zaman 
+git now 
