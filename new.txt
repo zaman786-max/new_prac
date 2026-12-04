@@ -29,3 +29,5 @@ elif choice == "4":
 
 else:
     print("Invalid choice!")
+git pull master 
+git init
