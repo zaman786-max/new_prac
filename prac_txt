@@ -1,0 +1,6 @@
+muhammadzamansial@fedora:~/Downloads$ git --version
+git version 2.56.1
+muhammadzamansial@fedora:~/Downloads$ dnf install git
+The requested operation requires superuser privileges. Please log in as a user with elevated rights, or use the "--assumeno" or "--downloadonly" options to run the command without modifying the system state.
+muhammadzamansial@fedora:~/Downloads$ 
+ kiaa bta raha he ye mery pass phely sy download he kiaa
